@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aayushsah"><code>LinkedIn ↗</code></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/aayush10_08"><code>Instagram ↗</code></a>&nbsp;&nbsp;
-  <a href="https://stackoverflow.com/users/29858589/aayush"><code>Stack Overflow ↗</code></a>&nbsp;&nbsp;
-  <a href="mailto:aayushsah0805@gmail.com"><code>Email ↗</code></a>
+  <a href="https://www.linkedin.com/in/aayushsah"><img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://www.instagram.com/aayush10_08"><img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/btn-instagram.svg" height="40" alt="Instagram"/></a>&nbsp;
+  <a href="https://stackoverflow.com/users/29858589/aayush"><img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/btn-stackoverflow.svg" height="40" alt="Stack Overflow"/></a>&nbsp;
+  <a href="mailto:aayushsah0805@gmail.com"><img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/btn-email.svg" height="40" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <sub>AI/ML engineer and Integrated M.Tech (AI &amp; ML) student at VIT Bhopal University — making deep learning models smaller, faster and deployable, from training and compression to constrained hardware and real products.</sub>
+  <img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/intro.svg" width="100%" alt="AI/ML engineer and Integrated M.Tech (AI &amp; ML) student at VIT Bhopal University. I make deep learning models smaller, faster and deployable — from training and compression to constrained hardware and real products."/>
 </p>
 
 <br/>
