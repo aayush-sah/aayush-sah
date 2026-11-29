@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Aayush — AI/ML Engineer"/>
+  <img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/header.svg" width="100%" alt="Aayush — AI/ML Engineer"/>
 </p>
 
 <p align="center">
@@ -122,5 +122,5 @@ Deep learning · Model compression · Computer vision · Multimodal learning · 
 <br/>
 
 <p align="center">
-  <img src="footer.svg" width="100%" alt=""/>
+  <img src="https://raw.githubusercontent.com/aayush-sah/aayush-sah/main/footer.svg" width="100%" alt=""/>
 </p>
