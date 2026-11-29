@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Aayush — AI/ML Engineer"/>
+  <img src="header.svg" width="100%" alt="Aayush — AI/ML Engineer"/>
 </p>
 
 <p align="center">
