@@ -122,5 +122,5 @@ Deep learning · Model compression · Computer vision · Multimodal learning · 
 <br/>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt=""/>
+  <img src="footer.svg" width="100%" alt=""/>
 </p>
