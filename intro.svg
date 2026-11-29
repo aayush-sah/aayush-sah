@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none"><style>
+  .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace; }
+  .sans { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .f { opacity: 0; animation: f .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes f { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .dot { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: .4; } 50% { opacity: 1; } }
+</style>
+  <defs><linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#c4b5fd" stop-opacity="0"/><stop offset=".5" stop-color="#c4b5fd" stop-opacity=".6"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient></defs>
+  <rect x="480" y="10" width="240" height="1" fill="url(#r)"/>
+  <g class="sans" font-size="19" text-anchor="middle">
+    <text class="f" style="animation-delay:.1s" x="600" y="56"><tspan fill="#a1a1aa">AI/ML engineer and </tspan><tspan fill="#f4f4f5" font-weight="500">Integrated M.Tech (AI &amp; ML)</tspan><tspan fill="#a1a1aa"> student at </tspan><tspan fill="#f4f4f5" font-weight="500">VIT Bhopal University</tspan><tspan fill="#a1a1aa">.</tspan></text>
+    <text class="f" style="animation-delay:.25s" x="600" y="88"><tspan fill="#a1a1aa">I make deep learning models </tspan><tspan fill="#f4f4f5" font-weight="500">smaller, faster and deployable</tspan><tspan fill="#a1a1aa"> — from training and</tspan></text>
+    <text class="f" style="animation-delay:.4s" x="600" y="120"><tspan fill="#a1a1aa">compression to </tspan><tspan fill="#f4f4f5" font-weight="500">constrained hardware</tspan><tspan fill="#a1a1aa"> and </tspan><tspan fill="#f4f4f5" font-weight="500">real products</tspan><tspan fill="#a1a1aa">.</tspan></text>
+  </g>
+</svg>
