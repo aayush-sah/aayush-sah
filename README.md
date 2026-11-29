@@ -1,108 +1,126 @@
-<!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Aayush%20👋&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Designer%20%E2%80%A2%20Builder&descAlignY=60&descSize=18" width="100%"/>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Training+neural+networks+%F0%9F%A7%A0;Designing+interfaces+in+Figma+%F0%9F%8E%A8;Building+full-stack+products+%F0%9F%9A%80;Launching+LUB+-+Lit+Up+Bright+%E2%9C%A8" alt="Typing SVG" />
-  </a>
+  <img src="./assets/header.svg" width="100%" alt="Aayush — AI/ML Engineer"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aayushsah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/aayush10_08"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://stackoverflow.com/users/29858589/aayush"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white"/></a>
-  <a href="mailto:aayushsah0805@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/aayushsah"><code>LinkedIn ↗</code></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/aayush10_08"><code>Instagram ↗</code></a>&nbsp;&nbsp;
+  <a href="https://stackoverflow.com/users/29858589/aayush"><code>Stack Overflow ↗</code></a>&nbsp;&nbsp;
+  <a href="mailto:aayushsah0805@gmail.com"><code>Email ↗</code></a>
+</p>
+
+<br/>
+
+### About
+
+AI/ML engineer and Integrated M.Tech (AI & ML) student at **VIT Bhopal University**. I work on making deep learning models smaller, faster and deployable — from training and compression to running them on constrained hardware and shipping them inside real products.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>RESEARCH</code></sub><br/>
+      <b>TinyML / Edge AI</b> — battery-aware pruning &amp; quantization for microcontrollers<br/><br/>
+      <b>Multimodal remote sensing</b> — fusing satellite imagery, LiDAR &amp; weather data for forest biomass and carbon estimation
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>EXPERIENCE</code></sub><br/>
+      <b>Product Manager Intern</b> — Roadcast<br/>
+      <sub>May 2026 – Jul 2026 · Delhi</sub><br/><br/>
+      <b>Full Stack Developer Intern</b> — AssistFlow<br/>
+      <sub>Mar 2026 – Jun 2026 · Remote</sub>
+    </td>
+  </tr>
+</table>
+
+<sub><code>CORE AREAS</code></sub><br/>
+Deep learning · Model compression · Computer vision · Multimodal learning · MLOps · Full-stack ML deployment
+
+<br/>
+
+### Stack
+
+<sub><code>AI · ML · DATA</code></sub><br/>
+<img src="https://img.shields.io/badge/PyTorch-18181b?style=flat-square&logo=pytorch&logoColor=e4e4e7" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-18181b?style=flat-square&logo=tensorflow&logoColor=e4e4e7" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/scikit--learn-18181b?style=flat-square&logo=scikitlearn&logoColor=e4e4e7" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/NumPy-18181b?style=flat-square&logo=numpy&logoColor=e4e4e7" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-18181b?style=flat-square&logo=pandas&logoColor=e4e4e7" alt="Pandas"/>
+<img src="https://img.shields.io/badge/SciPy-18181b?style=flat-square&logo=scipy&logoColor=e4e4e7" alt="SciPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-18181b?style=flat-square&logo=python&logoColor=e4e4e7" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/MLflow-18181b?style=flat-square&logo=mlflow&logoColor=e4e4e7" alt="MLflow"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-18181b?style=flat-square&logo=apachespark&logoColor=e4e4e7" alt="Apache Spark"/>
+<img src="https://img.shields.io/badge/Streamlit-18181b?style=flat-square&logo=streamlit&logoColor=e4e4e7" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Anaconda-18181b?style=flat-square&logo=anaconda&logoColor=e4e4e7" alt="Anaconda"/>
+
+<sub><code>LANGUAGES</code></sub><br/>
+<img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=e4e4e7" alt="Python"/>
+<img src="https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=e4e4e7" alt="C++"/>
+<img src="https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=e4e4e7" alt="Java"/>
+<img src="https://img.shields.io/badge/Go-18181b?style=flat-square&logo=go&logoColor=e4e4e7" alt="Go"/>
+<img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=e4e4e7" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=e4e4e7" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=e4e4e7" alt="PHP"/>
+<img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=e4e4e7" alt="HTML5"/>
+
+<sub><code>WEB · MOBILE</code></sub><br/>
+<img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=e4e4e7" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=e4e4e7" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=e4e4e7" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Three.js-18181b?style=flat-square&logo=threedotjs&logoColor=e4e4e7" alt="Three.js"/>
+<img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square&logo=flutter&logoColor=e4e4e7" alt="Flutter"/>
+<img src="https://img.shields.io/badge/WordPress-18181b?style=flat-square&logo=wordpress&logoColor=e4e4e7" alt="WordPress"/>
+<img src="https://img.shields.io/badge/Web3.js-18181b?style=flat-square&logo=web3dotjs&logoColor=e4e4e7" alt="Web3.js"/>
+
+<sub><code>BACKEND · DATA STORES</code></sub><br/>
+<img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=e4e4e7" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express&logoColor=e4e4e7" alt="Express"/>
+<img src="https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs&logoColor=e4e4e7" alt="NestJS"/>
+<img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=e4e4e7" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Flask-18181b?style=flat-square&logo=flask&logoColor=e4e4e7" alt="Flask"/>
+<img src="https://img.shields.io/badge/.NET-18181b?style=flat-square&logo=dotnet&logoColor=e4e4e7" alt=".NET"/>
+<img src="https://img.shields.io/badge/Kafka-18181b?style=flat-square&logo=apachekafka&logoColor=e4e4e7" alt="Kafka"/>
+<img src="https://img.shields.io/badge/Apache-18181b?style=flat-square&logo=apache&logoColor=e4e4e7" alt="Apache"/>
+<img src="https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=e4e4e7" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MongoDB-18181b?style=flat-square&logo=mongodb&logoColor=e4e4e7" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Firebase-18181b?style=flat-square&logo=firebase&logoColor=e4e4e7" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Oracle-18181b?style=flat-square" alt="Oracle"/>
+
+<sub><code>CLOUD · DEVOPS · TESTING</code></sub><br/>
+<img src="https://img.shields.io/badge/AWS-18181b?style=flat-square" alt="AWS"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-18181b?style=flat-square&logo=googlecloud&logoColor=e4e4e7" alt="Google Cloud"/>
+<img src="https://img.shields.io/badge/Azure-18181b?style=flat-square" alt="Azure"/>
+<img src="https://img.shields.io/badge/Vercel-18181b?style=flat-square&logo=vercel&logoColor=e4e4e7" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=e4e4e7" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=e4e4e7" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitLab%20CI-18181b?style=flat-square&logo=gitlab&logoColor=e4e4e7" alt="GitLab CI"/>
+<img src="https://img.shields.io/badge/Jest-18181b?style=flat-square&logo=jest&logoColor=e4e4e7" alt="Jest"/>
+<img src="https://img.shields.io/badge/Testing%20Library-18181b?style=flat-square&logo=testinglibrary&logoColor=e4e4e7" alt="Testing Library"/>
+
+<sub><code>DESIGN</code></sub><br/>
+<img src="https://img.shields.io/badge/Figma-18181b?style=flat-square&logo=figma&logoColor=e4e4e7" alt="Figma"/>
+<img src="https://img.shields.io/badge/Framer-18181b?style=flat-square&logo=framer&logoColor=e4e4e7" alt="Framer"/>
+<img src="https://img.shields.io/badge/Adobe-18181b?style=flat-square" alt="Adobe"/>
+<img src="https://img.shields.io/badge/Canva-18181b?style=flat-square" alt="Canva"/>
+
+<br/>
+
+### Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=aayush-sah&show_icons=true&hide_title=false&bg_color=0a0a0f&title_color=c4b5fd&text_color=a1a1aa&icon_color=5eead4&border_color=27272a&border_radius=14" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aayush-sah&layout=compact&bg_color=0a0a0f&title_color=c4b5fd&text_color=a1a1aa&icon_color=5eead4&border_color=27272a&border_radius=14" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aayush-sah&label=Profile%20views&color=61dafb&style=flat-square" alt="profile views"/>
-</p>
-
----
-
-## 💫 About Me
-
-<img align="right" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="coding"/>
-
-I'm a **20-year-old tech enthusiast** and aspiring **AI/ML Engineer** pursuing an **Integrated M.Tech (AI & ML)** at **VIT Bhopal University**. I love blending **deep learning**, **UI/UX design**, and **hardware integration** to build impactful, user-centric solutions.
-
-- 🧠 Training neural networks & exploring **TinyML / edge AI**
-- 🎨 Crafting interfaces in **Figma** and leading design for campus tech events
-- 💼 Ex-**Product Manager Intern** @ Roadcast · Ex-**Full Stack Developer Intern** @ AssistFlow
-- 🚀 Launching my personal brand — ***LUB · Lit Up Bright***
-- ⚡ I turn complex problems into accessible technology
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,go,js,ts,php,html&perline=12" />
-</p>
-
-**AI / ML & Data**
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,anaconda&perline=12" />
-  <br/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-</p>
-
-**Frontend & Mobile**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,flutter,wordpress&perline=12" />
-</p>
-
-**Backend & Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask,fastapi,dotnet,mysql,mongodb,firebase,kafka,apache&perline=12" />
-  <br/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web3.js-F16822?style=flat-square&logo=web3dotjs&logoColor=white"/>
-</p>
-
-**Cloud, DevOps & Testing**
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,vercel,git,github,gitlab,jest&perline=12" />
-</p>
-
-**Design**
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd&perline=12" />
-  <br/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=aayush-sah&theme=tokyonight&hide_border=true&show_icons=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aayush-sah&theme=tokyonight&hide_border=true&layout=compact" />
+  <img src="https://streak-stats.demolab.com/?user=aayush-sah&background=0a0a0f&border=27272a&border_radius=14&stroke=27272a&ring=c4b5fd&fire=5eead4&currStreakNum=f4f4f5&sideNums=f4f4f5&currStreakLabel=c4b5fd&sideLabels=a1a1aa&dates=71717a" alt="Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=aayush-sah&theme=tokyonight&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayush-sah&bg_color=0a0a0f&color=a1a1aa&line=c4b5fd&point=5eead4&area=true&area_color=7c3aed&hide_border=true&radius=14" alt="Contribution graph"/>
 </p>
+
+<br/>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayush-sah&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="./assets/footer.svg" width="100%" alt=""/>
 </p>
-
----
-
-<p align="center">
-  <i>“Turning complex problems into accessible technology.”</i>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
