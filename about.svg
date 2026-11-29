@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="466" viewBox="0 0 1200 466" fill="none">
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace; }
+    .f { opacity: 0; animation: f .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes f { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .orb { animation: drift 20s ease-in-out infinite alternate; }
+    @keyframes drift { to { transform: translate(-80px, 30px); } }
+    .dot { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  </style>
+  <defs>
+    <clipPath id="c"><rect width="1200" height="466" rx="18"/></clipPath>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="466" fill="#0a0a0f"/>
+    <circle class="orb" cx="1080" cy="20" r="140" fill="#7c3aed" opacity=".22" filter="url(#b)"/>
+    <rect x=".5" y=".5" width="1199" height="465" rx="17.5" stroke="#fff" stroke-opacity=".08"/>
+  </g>
+  <g class="f" style="animation-delay:0.1s"><circle class="dot" cx="60" cy="59" r="4" fill="#5eead4"/><text x="74" y="64" class="mono" font-size="13" letter-spacing="3" fill="#8b8b9a">RESEARCH</text></g>
+  <g class="f" style="animation-delay:0.2s"><circle class="dot" cx="644" cy="59" r="4" fill="#c4b5fd"/><text x="658" y="64" class="mono" font-size="13" letter-spacing="3" fill="#8b8b9a">EXPERIENCE</text></g>
+  <g class="f" style="animation-delay:0.3s"><text x="56" y="112" class="sans" font-size="21" font-weight="600" fill="#f4f4f5">TinyML / Edge AI</text><text x="56" y="140" class="sans" font-size="15.5" fill="#a1a1aa">Battery-aware pruning &amp; quantization for</text><text x="56" y="164" class="sans" font-size="15.5" fill="#a1a1aa">deploying neural networks on microcontrollers</text></g>
+  <g class="f" style="animation-delay:0.45s"><text x="56" y="222" class="sans" font-size="21" font-weight="600" fill="#f4f4f5">Multimodal Remote Sensing</text><text x="56" y="250" class="sans" font-size="15.5" fill="#a1a1aa">Fusing satellite imagery, LiDAR &amp; weather data</text><text x="56" y="274" class="sans" font-size="15.5" fill="#a1a1aa">for forest biomass and carbon-stock estimation</text></g>
+  <line x1="600" y1="48" x2="600" y2="300" stroke="#fff" stroke-opacity=".08"/>
+  <g class="f" style="animation-delay:0.35s"><text x="640" y="112" class="sans" font-size="21" font-weight="600" fill="#f4f4f5">Product Manager Intern</text><text x="640" y="140" class="sans" font-size="15.5" fill="#a1a1aa">Roadcast</text><text x="640" y="168" class="mono" font-size="12.5" fill="#71717a">MAY 2026 — JUL 2026  ·  DELHI</text></g>
+  <g class="f" style="animation-delay:0.5s"><text x="640" y="222" class="sans" font-size="21" font-weight="600" fill="#f4f4f5">Full Stack Developer Intern</text><text x="640" y="250" class="sans" font-size="15.5" fill="#a1a1aa">AssistFlow — built SkillLoop, an education platform</text><text x="640" y="278" class="mono" font-size="12.5" fill="#71717a">MAR 2026 — JUN 2026  ·  REMOTE</text></g>
+  <line x1="56" y1="330" x2="1144" y2="330" stroke="#fff" stroke-opacity=".08"/>
+  <g class="f" style="animation-delay:0.6s"><circle class="dot" cx="60" cy="367" r="4" fill="#5eead4"/><text x="74" y="372" class="mono" font-size="13" letter-spacing="3" fill="#8b8b9a">CORE AREAS</text></g>
+  <g class="f" style="animation-delay:0.70s"><rect x="56" y="392" width="134" height="30" rx="8" fill="#131318" stroke="#ffffff" stroke-opacity=".10"/><text x="123.0" y="411.9" text-anchor="middle" class="mono" font-size="13.5" fill="#d4d4d8">Deep Learning</text></g>
+  <g class="f" style="animation-delay:0.76s"><rect x="198" y="392" width="166" height="30" rx="8" fill="#1a1630" stroke="#c4b5fd" stroke-opacity=".45"/><text x="281.0" y="411.9" text-anchor="middle" class="mono" font-size="13.5" fill="#c4b5fd">Model Compression</text></g>
+  <g class="f" style="animation-delay:0.82s"><rect x="372" y="392" width="150" height="30" rx="8" fill="#131318" stroke="#ffffff" stroke-opacity=".10"/><text x="447.0" y="411.9" text-anchor="middle" class="mono" font-size="13.5" fill="#d4d4d8">Computer Vision</text></g>
+  <g class="f" style="animation-delay:0.88s"><rect x="530" y="392" width="182" height="30" rx="8" fill="#131318" stroke="#ffffff" stroke-opacity=".10"/><text x="621.0" y="411.9" text-anchor="middle" class="mono" font-size="13.5" fill="#d4d4d8">Multimodal Learning</text></g>
+  <g class="f" style="animation-delay:0.94s"><rect x="720" y="392" width="69" height="30" rx="8" fill="#131318" stroke="#ffffff" stroke-opacity=".10"/><text x="754.5" y="411.9" text-anchor="middle" class="mono" font-size="13.5" fill="#d4d4d8">MLOps</text></g>
+  <g class="f" style="animation-delay:1.00s"><rect x="797" y="392" width="134" height="30" rx="8" fill="#131318" stroke="#ffffff" stroke-opacity=".10"/><text x="864.0" y="411.9" text-anchor="middle" class="mono" font-size="13.5" fill="#d4d4d8">ML Deployment</text></g>
+
+</svg>
